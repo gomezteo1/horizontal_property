@@ -68,7 +68,7 @@
 </body>
 
 <script src="js/usuario.js"></script>
-<script src="js/jquery-3.2.1.min.js"></script>	
+<script src="js/jquery-3.7.1.min.js"></script>	
 <script src="js/popper.min.js"></script>
 <script src="js/bootstrap.min.js"></script>
 <script src="js/validator.min.js"></script>
